@@ -173,4 +173,21 @@ java -classpath app/*:plugin/* de.hft.stuttgart.citydoctor2.CityDoctorValidation
 echo END of parsing ./examples/Building/FZK-Haus_CityGML3.0_LOD3_with_interior.gml
 ```
 
+Reviewing the output on the [separate](./resources/20240318_outputlog.txt) page.
+
+The following logs appear after the Exception messages, therefore the related files might be the triggers of the Exceptions.
+
+```
+END of parsing ./examples/XLink-examples/5_Building_with_Building_Installation/CityGML_2.gml
+
+END of parsing ./examples/XLink-examples/5_Building_with_Building_Installation/CityGML_3.gml
+
+END of parsing ./examples/Examples-from-CityGML-2.0/building/CityGMLv3/Building_LOD3-EPSG25832.gml
+
+END of parsing ./examples/Examples-from-CityGML-2.0/building/CityGMLv2/Building_LOD3-EPSG25832.gml
+
+END of parsing ./examples/Examples-from-CityGML-2.0/building/CityGMLv2/Building_LOD4-EPSG25832.gml
+
+END of parsing ./examples/Building/FZK-Haus_CityGML3.0_LOD3_with_interior.gml
+```
 
