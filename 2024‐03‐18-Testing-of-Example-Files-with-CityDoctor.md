@@ -1,4 +1,4 @@
-Using the CityDoctorValidation-3.13.1-lin.zip from https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctorreleases/-/tree/master/CityDoctorValidation/3.13.1, a batch script with the following contents was executed to run CityDoctor over all CityGML files contained in the examples folder of this repository.
+Using the CityDoctorValidation-3.13.1-lin.zip from https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctorreleases/-/tree/master/CityDoctorValidation/3.13.1, a batch script with the following contents was executed to run CityDoctor over all CityGML files contained in the [examples](https://github.com/opengeospatial/CityGML3.0-GML-Encoding/tree/main/resources/examples) folder of this repository.
 
 The output is on a [separate](./resources/20240318_outputlog.txt) page.
 
