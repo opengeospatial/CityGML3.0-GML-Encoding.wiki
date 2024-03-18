@@ -2,6 +2,8 @@ Using the CityDoctorValidation-3.13.1-lin.zip from https://transfer.hft-stuttgar
 
 Note that the `echo` statement is placed after each CityDoctorValidation call so that any long message from a Java Exception can be easily associated with the CityGML file that caused the Exception.
 
+Note also that folders named `Basic examples` and  `Real-world examples` have been renamed `Basic-examples` and `Real-world-examples` respectively. This is to avoid spaces in filenames on the commandline interface.
+
 ```sh
 java -classpath app/*:plugin/* de.hft.stuttgart.citydoctor2.CityDoctorValidation -in ./examples/Dynamizer/Building_CityGML3.0_with_Dynamizer_and_SensorConnection_V2.gml -config testConfigWithStreaming.yml -xmlReport ./output/Dynamizer/Building_CityGML3.0_with_Dynamizer_and_SensorConnection_V2.xml
 
