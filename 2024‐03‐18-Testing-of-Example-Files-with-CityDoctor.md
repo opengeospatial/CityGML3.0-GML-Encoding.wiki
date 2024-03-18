@@ -1,5 +1,7 @@
 Using the CityDoctorValidation-3.13.1-lin.zip from https://transfer.hft-stuttgart.de/gitlab/citydoctor/citydoctorreleases/-/tree/master/CityDoctorValidation/3.13.1, a batch script with the following contents was executed to run CityDoctor over all CityGML files contained in the examples folder of this repository.
 
+The output is on a [separate](./resources/20240318_outputlog.txt) page.
+
 Note that the `echo` statement is placed after each CityDoctorValidation call so that any long message from a Java Exception can be easily associated with the CityGML file that caused the Exception.
 
 Note also that folders named `Basic examples` and  `Real-world examples` have been renamed `Basic-examples` and `Real-world-examples` respectively. This is to avoid spaces in filenames on the commandline interface.
@@ -171,4 +173,4 @@ java -classpath app/*:plugin/* de.hft.stuttgart.citydoctor2.CityDoctorValidation
 echo END of parsing ./examples/Building/FZK-Haus_CityGML3.0_LOD3_with_interior.gml
 ```
 
-The output is [here](./resources/20240318_outputlog.txt).
+
