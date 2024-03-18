@@ -171,3 +171,4 @@ java -classpath app/*:plugin/* de.hft.stuttgart.citydoctor2.CityDoctorValidation
 echo END of parsing ./examples/Building/FZK-Haus_CityGML3.0_LOD3_with_interior.gml
 ```
 
+The output is [here](./resources/20240318_outputlog.txt).
